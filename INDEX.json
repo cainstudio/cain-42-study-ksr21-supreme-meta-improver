@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+  "seal": "OMEGA-000001639",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T11:27:52Z",
+  "sealed_merkle_root": "9e76c2628299b0292505befd83646e82756824544a7ef2168f44d1a7e6dec894",
+  "root_matches": true,
+  "study_verdict": "NO REGRESSION"
+ }
+]

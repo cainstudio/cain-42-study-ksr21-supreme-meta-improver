@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr21-supreme-meta-improver-2026-12-02": {
+   "seal_label": "OMEGA-000001639",
+   "seal_number": 1639,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "9e76c2628299b0292505befd83646e82756824544a7ef2168f44d1a7e6dec894",
+   "verifier": "verify_ksr21_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_56f54ea14f3e422ea973125b",
+   "sealed_at": "2026-12-02T11:27:52Z",
+   "bundle": "https://clawx.click/evidence/ksr21-supreme-meta-improver-2026-12-02/"
+  }
+ }
+}
